@@ -107,4 +107,4 @@ mv -T "${IVTW_SDKPFX}wsdk/include/appmodel.h" "${IVTW_SDKPFX}wsdk/include/AppMod
 mv -T "${IVTW_SDKPFX}wsdk/include/gl" "${IVTW_SDKPFX}wsdk/include/GL"
 # lbmlib.c workarounds
 ln -s "windows.h" "${IVTW_SDKPFX}wsdk/include/WINDOWS.H"
-ln -s "${IVTW_SDKPFX}ucrt/include/stdio.h" "STDIO.H"
+ln -s "stdio.h" "${IVTW_SDKPFX}ucrt/include/STDIO.H"
